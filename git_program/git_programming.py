@@ -1,2 +1,1 @@
-def registatrion(name,email):
-    pass
+print("Hello world")
