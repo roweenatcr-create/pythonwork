@@ -1,0 +1,12 @@
+"""
+w.a.p of a function to return a leap year of a given year
+"""
+
+def is_leap_year(year):
+    if (year%100 == 0 and year%400 == 0) or (year%100 !=0 and year%4 == 0):
+       return True
+    else:
+       return False
+        
+
+print(is_leap_year(1900))

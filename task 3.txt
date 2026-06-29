@@ -1,0 +1,83 @@
+1. Display numbers from 10 to 50
+
+2. Display even numbers from 50 to 100
+
+3. Display sum of numbers from 10 to 50
+
+4. Display sum of even numbers from 50 to 100
+
+5. Display product of numbers from 10 to 20
+
+6. Write a program to display product of even numbers from 10 to 25
+
+7. Write a program to display product of even numbers and sum of odd numbers from 10 to 20
+
+8. Factorial of a number
+
+
+IF...ELIF...ELSE PROGRAMS
+
+1. Write a program to calculate salary with bonus:
+   If salary < 20000 → 20% bonus
+   20000–50000 → 10% bonus
+   >50000 → 5% bonus
+
+2. Write a program to check login:
+   If username and password match → "Login Successful"
+   If username correct but password wrong → "Incorrect Password"
+   Else → "User not found"
+
+3. Write a program to calculate discount:
+   Purchase amount:
+   <1000 → 5%
+   1000–5000 → 10%
+   >5000 → 15%
+
+4. Write a program to classify a triangle based on sides:
+   All equal → Equilateral
+   Two equal → Isosceles
+   All different → Scalene
+
+5. Write a program to check exam result:
+   If any subject mark < 40 → Fail
+   If all ≥ 40 and average ≥ 75 → Distinction
+   If average ≥ 60 → First Class
+   Else → Pass
+
+6. Write a program to calculate taxi fare:
+   First 5 km → Rs.10/km
+   Next 5 km → Rs.8/km
+   Remaining → Rs.5/km
+
+7. Write a program to check BMI category:
+   <18.5 → Underweight
+   18.5–24.9 → Normal
+   25–29.9 → Overweight
+   ≥30 → Obese
+
+8. Write a program to check shopping delivery:
+   Order amount > 2000 → Free delivery
+   1000–2000 → Rs.50 delivery
+   <1000 → Rs.100 delivery
+
+9. Write a program to check character type:
+   Alphabet → check uppercase or lowercase
+   Digit → print "Number"
+   Special character → print "Special Character"
+
+10. Write a program to calculate bank interest:
+    Age < 18 → 4%
+    18–60 → 6%
+    >60 → 8%
+
+11. Write a program for movie ticket pricing:
+    Age < 12 → Rs.100
+    12–60 → Rs.200
+    >60 → Rs.150
+    Weekend → add Rs.50 extra
+
+12. Write a program to check number range:
+    1–50 → "Low"
+    51–100 → "Medium"
+    >100 → "High"
+    Otherwise → "Invalid input"

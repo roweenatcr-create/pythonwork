@@ -1,0 +1,138 @@
+
+**1. E-commerce Order Calculation**
+An online store has the following pricing:
+
+* Item price = ₹750
+* Quantity = 4
+* Discount = 10% on total price
+* Delivery charge = ₹50 (only if the total after discount is less than ₹2000)
+
+Task: Calculate the final amount to be paid.
+
+---
+
+**2. Salary Breakdown**
+An employee has:
+
+* Basic salary = ₹25,000
+* HRA = 20% of basic
+* Bonus = ₹5,000
+* Tax = 10% on total salary (basic + HRA + bonus)
+
+Task: Find the final in-hand salary.
+
+---
+
+**3. Fuel Consumption**
+A bike travels 180 km using 6 liters of petrol. Petrol price is ₹110 per liter.
+
+Task: Find:
+
+* Mileage (km per liter)
+* Total cost of petrol used
+* Cost per km
+
+---
+
+**4. Classroom Attendance Percentage**
+A student attended 42 classes out of 50 total classes.
+
+Task:
+
+* Calculate attendance percentage
+* Check if the student is eligible (minimum required = 75%)
+
+---
+
+**5. Simple Interest Calculation**
+A person invests ₹10,000 for 3 years at an interest rate of 8% per year.
+
+Task:
+
+* Calculate simple interest
+* Find total amount after 3 years
+
+---
+
+**6. Grocery Store Billing**
+A customer buys:
+
+* Rice: 5 kg at ₹60/kg
+* Sugar: 2 kg at ₹45/kg
+* Oil: 1.5 liters at ₹150/liter
+
+A discount of ₹100 is applied if the total exceeds ₹500.
+
+Task: Calculate the final bill.
+
+---
+
+**7. Exam Result Processing**
+A student scored marks:
+
+* Math = 78
+* Science = 82
+* English = 69
+* Computer = 90
+
+Task:
+
+* Calculate total marks
+* Calculate average
+* Calculate percentage
+
+---
+
+**8. Electricity Bill Calculation**
+Electricity usage:
+
+* First 100 units → ₹5/unit
+* Next 100 units → ₹7/unit
+* Remaining units → ₹10/unit
+
+User consumed 250 units.
+
+Task: Calculate total bill.
+
+---
+
+**9. Profit and Loss**
+A shopkeeper buys a product for ₹1200 and sells it for ₹1500.
+
+Task:
+
+* Calculate profit
+* Calculate profit percentage
+
+---
+
+**10. Time and Work Earnings**
+A worker earns ₹500 per day. He worked:
+
+* 20 full days
+* 5 half days
+
+Task: Calculate total earnings.
+
+---
+
+**11. Loan Calculation (Basic EMI Approximation)**
+Loan amount = ₹50,000
+Interest rate = 10% per year
+Time = 2 years
+
+Task:
+
+* Calculate total interest
+* Calculate total amount to be paid
+* Calculate approximate monthly payment
+
+---
+
+**12. Mobile Data Usage**
+A user has a 2GB/day data plan for 28 days.
+
+Task:
+
+* Calculate total data available in the month
+* If the user consumes 1.5GB daily, calculate remaining data at the end

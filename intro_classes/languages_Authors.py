@@ -1,0 +1,5 @@
+print("Java - James Gosling")
+print("CPP - Bjarne Stroustrup")
+print("Python - Guido van Rossum")
+print("C - Dennis Ritchie")
+print("R - Ross Ihaka and robert Gentleman")

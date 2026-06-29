@@ -1,0 +1,12 @@
+orders = ["tea","coffee","juice","tea","dosa","juice"]
+print(orders)
+orders.append("idli")
+print(orders)
+orders.insert(3,"icecream")
+print(orders)
+orders.pop(4)
+print(orders)
+orders.remove("juice")
+print(orders)
+orders.index("icecream")
+print(orders)
